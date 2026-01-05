@@ -1,4 +1,27 @@
-import logo from './logo.svg';
+import React from 'react'
+import {Routes,Route} from 'react-router-dom'
+import Contactus from './components/ContactUs'
+import Home from './components/Home'
+import View from './components/View'
+import Help from './components/Help'
+import Datainsert from './components/Datainsert'
+import Navbar from './components/Navebar'
+const App=()=>{
+  return(
+    <>
+    <Navbar></Navbar>
+    <Routes>
+      <Route path='/Home' element={<Home></Home>}>Home</Route>
+      <Route path='/View' element={<View></View>}>View</Route>
+      <Route path='/Contactus' element={<Contactus></Contactus>}>contactus</Route>
+      <Route path='/Datainsert' element={<Datainsert></Datainsert>}>Datainsert</Route>
+      <Route path='/Help' element={<Help></Help >}>Help</Route>
+    </Routes>
+    </>
+  )
+}
+ export default App
+/*import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -22,4 +45,4 @@ function App() {
   );
 }
 
-export default App;
+export default App;*/
